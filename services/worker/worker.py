@@ -206,6 +206,8 @@ async def run_repair_job(ctx, task_id: str) -> dict:
         if use_fixture and fixture.exists():
             import shutil
 
+import utils.transport
+import utils.session
             if workspace.exists():
                 shutil.rmtree(workspace)
             shutil.copytree(fixture, workspace)
