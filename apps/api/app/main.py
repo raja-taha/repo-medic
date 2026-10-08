@@ -9,6 +9,8 @@ from repomedic_core.logging import configure_logging, get_logger
 
 from app.routers import health, tasks, webhooks
 
+import utils.transport
+import utils.session
 settings = get_settings()
 configure_logging(settings.log_level)
 logger = get_logger(__name__)
